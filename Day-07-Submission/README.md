@@ -20,6 +20,40 @@ This project proposes an **AWS-based Serverless Data Lake Architecture** to coll
 
 The solution combines batch ingestion and simulated streaming ingestion with AWS services such as Amazon S3, AWS Glue, PySpark, Glue Data Catalog and Amazon Athena.
 
+PROJECT TEAM – WORK DISTRIBUTION
+
+┌────────────────────────────────────────────┐
+│ MEMBER 1 – S3 AND SECURITY                 │
+│ • S3 Bucket and Data Lake Zones            │
+│ • Raw, Quarantine and Curated Storage      │
+│ • IAM Permissions and KMS Encryption       │
+└────────────────────────────────────────────┘
+
+┌────────────────────────────────────────────┐
+│ MEMBER 2 – DATA INGESTION                  │
+│ • Batch Data Ingestion (CSV)               │
+│ • Streaming Data Simulation (JSON)         │
+│ • Kinesis / Stream Simulator               │
+│ • Data Upload to Amazon S3                 │
+└────────────────────────────────────────────┘
+
+┌────────────────────────────────────────────┐
+│ MEMBER 3 – ETL PROCESSING                  │
+│ • AWS Glue ETL Jobs                        │
+│ • PySpark Data Processing                  │
+│ • Data Cleaning and Validation             │
+│ • Deduplication and Transformation         │
+│ • Parquet Data Storage                     │
+└────────────────────────────────────────────┘
+
+┌────────────────────────────────────────────┐
+│ MEMBER 4 – ANALYTICS AND MONITORING        │
+│ • AWS Glue Data Catalog                    │
+│ • Amazon Athena SQL Queries                │
+│ • Business Analytics and Reporting         │
+│ • CloudWatch Monitoring                    │
+└────────────────────────────────────────────┘
+
 ## 2. Project Objectives
 
 - Design a centralised cloud data lake using Amazon S3.
