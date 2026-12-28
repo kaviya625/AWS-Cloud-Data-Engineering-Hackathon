@@ -23,8 +23,11 @@ The solution combines batch ingestion and simulated streaming ingestion with AWS
 PROJECT TEAM – WORK DISTRIBUTION
 
 MEMBER 1 – S3 AND SECURITY
+
 MEMBER 2 – DATA INGESTION
+
 MEMBER 3 – ETL PROCESSING
+
 MEMBER 4 – ANALYTICS AND MONITORING
 
 ## 2. Project Objectives
